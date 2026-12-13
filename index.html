@@ -3,41 +3,123 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clínica de Biomedicina Estética Dra Kelly Tatematsu | Florianópolis</title>
+<title>Clínica de Biomedicina Estética Dra Kelly Tatematsu — Florianópolis</title>
+<meta name="description" content="Clínica de Biomedicina Estética Dra Kelly Tatematsu em Florianópolis. Cuidado e ciência para a sua beleza. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#fdf7f4;color:#333;text-align:center}
-header{padding:48px 20px 24px}
-h1{font-size:36px;margin:0;color:#8a4b6e}
-.sub{font-size:18px;color:#666;margin-top:8px}
-.btn{display:inline-block;margin:24px 0;padding:14px 28px;background:#25d366;color:#fff;text-decoration:none;border-radius:30px;font-size:18px;font-weight:bold}
-section{padding:24px 20px;max-width:640px;margin:0 auto}
-h2{color:#8a4b6e}
-ul{list-style:none;padding:0}
-li{background:#fff;margin:10px 0;padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-footer{padding:24px;font-size:14px;color:#888}
-a{color:#8a4b6e}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--cream:#FBF6F0;--plum:#6E3B54;--rose:#C48AA0;--ink:#3A3238;--soft:#8A7A82;--gold:#C9A227;--wa:#25D366}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--plum)}
+img{max-width:100%;display:block}
+a{text-decoration:none}
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:linear-gradient(rgba(70,32,52,.62),rgba(70,32,52,.45)),url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1920&q=80') center/cover;padding:80px 24px}
+.eyebrow{letter-spacing:4px;font-size:13px;font-weight:500;text-transform:uppercase;color:#F3D9E4;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,8vw,72px);color:#fff;font-weight:700;line-height:1.08}
+.hero .sub{font-size:clamp(17px,2.6vw,22px);font-weight:300;max-width:660px;margin:20px auto 34px;color:#F8EEF3}
+.btn{display:inline-block;padding:16px 36px;border-radius:40px;font-weight:600;font-size:16px;letter-spacing:.5px;transition:.3s}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.7);color:#fff;margin-left:12px}
+.section{padding:96px 24px;max-width:1140px;margin:0 auto}
+.kicker{text-align:center;letter-spacing:4px;font-size:12px;text-transform:uppercase;color:var(--rose);font-weight:600;margin-bottom:12px}
+.section h2{text-align:center;font-size:clamp(30px,5vw,44px);margin-bottom:18px}
+.lead{text-align:center;max-width:640px;margin:0 auto 54px;color:var(--soft);font-weight:300;font-size:18px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about img{border-radius:20px;box-shadow:0 24px 48px rgba(110,59,84,.18)}
+.about h2{text-align:left}
+.about p{color:var(--soft);font-weight:300;font-size:17px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 12px 32px rgba(110,59,84,.10);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card img{height:190px;width:100%;object-fit:cover}
+.card .txt{padding:26px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--soft);font-weight:300;font-size:15px}
+.benefits{background:#fff}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;text-align:center}
+.bgrid .ico{font-size:30px;color:var(--rose);margin-bottom:12px}
+.bgrid h3{font-size:20px;margin-bottom:8px}
+.bgrid p{color:var(--soft);font-weight:300;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;text-align:center}
+.step .num{width:56px;height:56px;margin:0 auto 16px;border-radius:50%;border:2px solid var(--rose);color:var(--plum);font-family:'Playfair Display',serif;font-size:24px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{color:var(--soft);font-weight:300;font-size:15px}
+.visit{text-align:center;background:var(--plum);color:#F8EEF3}
+.visit h2{color:#fff}
+.visit p{font-weight:300;font-size:18px;margin-bottom:10px}
+.visit a{color:#F3D9E4;border-bottom:1px solid var(--rose)}
+.visit .btn{margin-top:26px}
+footer{padding:36px 24px;text-align:center;color:var(--soft);font-size:14px;font-weight:300}
+.wa-float{position:fixed;right:20px;bottom:20px;background:var(--wa);color:#fff;padding:14px 24px;border-radius:40px;font-weight:600;box-shadow:0 12px 28px rgba(37,211,102,.4);z-index:99}
+@media(max-width:760px){.about{grid-template-columns:1fr}.btn-ghost{margin-left:0;margin-top:12px}}
 </style>
 </head>
 <body>
-<header>
-<h1>Clínica de Biomedicina Estética Dra Kelly Tatematsu</h1>
-<p class="sub">Biomedicina estética em Florianópolis</p>
-<a class="btn" href="https://wa.me/5548999738069?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cl%C3%ADnica%20de%20Biomedicina%20Est%C3%A9tica%20Dra%20Kelly%20Tatematsu%20e%20quero%20mais%20informa%C3%A7%C3%B5es.">Falar no WhatsApp</a>
+<header class="hero">
+<div>
+<p class="eyebrow">Florianópolis · Biomedicina Estética</p>
+<h1>Dra Kelly Tatematsu</h1>
+<p class="sub">Clínica de Biomedicina Estética em Florianópolis. Cuidado, ciência e autoestima em cada atendimento.</p>
+<a class="btn btn-wa" href="https://wa.me/5548999738069?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cl%C3%ADnica%20de%20Biomedicina%20Est%C3%A9tica%20Dra%20Kelly%20Tatematsu%20e%20quero%20mais%20informa%C3%A7%C3%B5es.">Agendar pelo WhatsApp</a>
+<a class="btn btn-ghost" href="#tratamentos">Conhecer tratamentos</a>
+</div>
 </header>
-<section>
-<h2>Tratamentos</h2>
-<ul>
-<li>Biomedicina estética</li>
-<li>Estética facial</li>
-<li>Estética corporal</li>
-<li>Procedimentos estéticos</li>
-</ul>
+<section class="section about" id="sobre">
+<img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1000&q=80" alt="Tratamento estético em ambiente acolhedor" loading="lazy">
+<div>
+<p class="kicker" style="text-align:left">Sobre a clínica</p>
+<h2>Beleza com ciência e cuidado personalizado</h2>
+<p>A Clínica de Biomedicina Estética Dra Kelly Tatematsu une conhecimento científico e atendimento próximo em Florianópolis. Cada atendimento é pensado para realçar a sua beleza com segurança e naturalidade.</p>
+<p>Um espaço acolhedor, com hora marcada, para você se cuidar com tranquilidade.</p>
+</div>
 </section>
-<section>
-<h2>Onde estamos</h2>
+<section class="section" id="tratamentos">
+<p class="kicker">Tratamentos</p>
+<h2>Como podemos cuidar de você</h2>
+<p class="lead">Tratamentos de biomedicina estética para o seu bem-estar e a sua autoestima.</p>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Estética facial" loading="lazy"><div class="txt"><h3>Estética facial</h3><p>Cuidados faciais para uma pele mais bonita, saudável e iluminada.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1596178060671-7a80dc8059ea?auto=format&fit=crop&w=800&q=80" alt="Estética corporal" loading="lazy"><div class="txt"><h3>Estética corporal</h3><p>Tratamentos corporais para cuidar do contorno e da harmonia do seu corpo.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Biomedicina estética" loading="lazy"><div class="txt"><h3>Biomedicina estética</h3><p>Procedimentos estéticos com base científica e atendimento personalizado.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Procedimentos estéticos" loading="lazy"><div class="txt"><h3>Procedimentos estéticos</h3><p>Tecnologia e cuidado para realçar a sua beleza com naturalidade.</p></div></div>
+</div>
+</section>
+<section class="benefits">
+<div class="section">
+<p class="kicker">Por que a clínica</p>
+<h2>Uma experiência de cuidado completa</h2>
+<p class="lead">Mais do que estética: um momento só seu, com atenção a cada detalhe.</p>
+<div class="bgrid">
+<div><div class="ico">✿</div><h3>Atendimento personalizado</h3><p>Cada atendimento é pensado para a sua necessidade e o seu momento.</p></div>
+<div><div class="ico">❀</div><h3>Ambiente acolhedor</h3><p>Espaço reservado e tranquilo para você relaxar durante a sessão.</p></div>
+<div><div class="ico">✦</div><h3>Agendamento fácil</h3><p>Marque seu horário pelo WhatsApp, sem complicação.</p></div>
+<div><div class="ico">♡</div><h3>Base científica</h3><p>Biomedicina estética com conhecimento técnico e segurança.</p></div>
+</div>
+</div>
+</section>
+<section class="section" id="agendar">
+<p class="kicker">Como funciona</p>
+<h2>Agendar é simples</h2>
+<p class="lead">Em três passos você garante o seu momento de cuidado.</p>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Chame no WhatsApp</h3><p>Toque no botão e fale com a gente pelo WhatsApp.</p></div>
+<div class="step"><div class="num">2</div><h3>Escolha o horário</h3><p>Encontre o melhor dia e horário para o seu atendimento.</p></div>
+<div class="step"><div class="num">3</div><h3>Venha se cuidar</h3><p>Chegue, relaxe e aproveite a sua sessão.</p></div>
+</div>
+</section>
+<section class="visit">
+<div class="section">
+<p class="kicker" style="color:#F3D9E4">Visite-nos</p>
+<h2>Estamos em Florianópolis</h2>
 <p>Florianópolis, SC</p>
-<p><a href="https://instagram.com/biomedicakellytatematsu" target="_blank">Instagram: @biomedicakellytatematsu</a></p>
+<p>Siga a clínica no Instagram: <a href="https://instagram.com/biomedicakellytatematsu" target="_blank" rel="noopener">@biomedicakellytatematsu</a></p>
+<a class="btn btn-wa" href="https://wa.me/5548999738069?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cl%C3%ADnica%20de%20Biomedicina%20Est%C3%A9tica%20Dra%20Kelly%20Tatematsu%20e%20quero%20agendar%20um%20hor%C3%A1rio.">Agendar meu horário</a>
+</div>
 </section>
-<footer>Clínica de Biomedicina Estética Dra Kelly Tatematsu — Florianópolis, SC</footer>
+<footer>Clínica de Biomedicina Estética Dra Kelly Tatematsu · Florianópolis, SC</footer>
+<a class="wa-float" href="https://wa.me/5548999738069?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cl%C3%ADnica%20de%20Biomedicina%20Est%C3%A9tica%20Dra%20Kelly%20Tatematsu.">Agendar pelo WhatsApp</a>
 </body>
 </html>
